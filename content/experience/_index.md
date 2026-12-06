@@ -9,8 +9,6 @@ aliases = ['/resume/']
 
 **Engineering Physics, University of British Columbia**
 
-[LinkedIn](http://www.linkedin.com/in/yunxingubc) · [Email](mailto:yunxinggm@gmail.com) · [Portfolio](https://drive.google.com/drive/folders/15ArKfqGSwRLzFuxCGomfTxDd_HzTchQj?usp=sharing) · [Download PDF resume](/Yun_Xing_resume.pdf)
-
 ## Roles
 
 {{< cards cols="1" >}}

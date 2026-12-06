@@ -3,20 +3,26 @@ locale = 'en-us'
 title = 'Yun Xing | UBC Engineering Physics'
 theme = 'hextra'
 
+# Top-right links (pages are reached from the left sidebar)
 [[menu.main]]
-  name = "Experience"
-  pageRef = "/experience"
+  name = "LinkedIn"
+  url = "https://www.linkedin.com/in/yunxingubc"
   weight = 1
 
 [[menu.main]]
-  name = "Projects"
-  pageRef = "/projects"
+  name = "Email"
+  url = "mailto:yunxinggm@gmail.com"
   weight = 2
 
 [[menu.main]]
-  name = "Photography"
-  pageRef = "/photography"
+  name = "Portfolio PDF"
+  url = "https://yxing6.github.io/Yun_Xing_portfolio.pdf"
   weight = 3
+
+[[menu.main]]
+  name = "Resume PDF"
+  url = "https://yxing6.github.io/Yun_Xing_resume.pdf"
+  weight = 4
 
 [markup.goldmark.renderer]
   unsafe = true
