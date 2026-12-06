@@ -17,7 +17,7 @@ weight = 2
 
 ## Radio-Frequency Communications Team Lead
 
-**UBC Orbit Satellite Design Team**
+**UBC Orbit Satellite Design Team** · [Read more on the ALEASAT page →](/projects/aleasat/)
 
 - Lead the Radio Communications team to develop a half-duplex UHF link for the 1U LEO Earth Observation CubeSat, ALEASAT.
 - Manage the project licensing process, communicating with national and international regulatory bodies to secure proper spectrum licensing for launch, and a remote sensing license for image capture.

@@ -1,0 +1,49 @@
+/* Figures with captions, used on project pages */
+.fig {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+.fig img {
+  margin: 0 auto;
+  max-width: 100%;
+  border-radius: 6px;
+}
+.fig figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  opacity: 0.75;
+}
+
+/* Two images side by side; stacks on narrow screens */
+.fig-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-items: start;
+  margin: 1.5rem 0;
+}
+.fig-row .fig {
+  margin: 0;
+}
+@media (max-width: 640px) {
+  .fig-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Small floating image beside text; stacks on narrow screens */
+.fig-side {
+  float: right;
+  width: 40%;
+  margin: 0 0 1rem 1.5rem;
+}
+@media (max-width: 640px) {
+  .fig-side {
+    float: none;
+    width: 100%;
+    margin: 1.5rem 0;
+  }
+}
+.clear {
+  clear: both;
+}
