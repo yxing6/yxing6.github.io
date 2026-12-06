@@ -87,3 +87,26 @@
 .content h3 a:hover {
   text-decoration: underline;
 }
+
+/* Photos side by side at the same height, centred with space around them */
+.fig-row-equal {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+.fig-row-equal .fig {
+  margin: 0;
+}
+.fig-row-equal img {
+  height: 320px;
+  width: auto;
+}
+@media (max-width: 640px) {
+  .fig-row-equal {
+    gap: 1rem;
+  }
+  .fig-row-equal img {
+    height: 220px;
+  }
+}

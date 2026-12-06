@@ -12,9 +12,9 @@ type = 'docs'
 
 I'm Yun, a final year student in Engineering Physics at the University of British Columbia. At UBC, I devote my time to UBC Orbit, developing a 1U Earth Observation CubeSat, [ALEASAT](https://www.ubcorbit.com/projects). Outside of school, I enjoy doing sports! I did solo skydiving and completed my first marathon this year. Stay tuned for 100 km trail running updates!
 
-<div class="fig-row">
+<div class="fig-row-equal">
   <figure class="fig">
-    <img src="/images/home/sky-diving.jpg" alt="Solo skydiving in free fall, three frames">
+    <img src="/images/home/sky-landing.jpg" alt="Landing under canopy after a solo skydive">
     <figcaption>Solo skydiving</figcaption>
   </figure>
   <figure class="fig">
