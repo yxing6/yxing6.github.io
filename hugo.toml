@@ -1,6 +1,6 @@
 baseURL = 'https://yxing6.github.io/'
 locale = 'en-us'
-title = 'Yun Xing | Engineering Physics'
+title = 'Yun Xing | UBC Engineering Physics'
 theme = 'hextra'
 
 [[menu.main]]
