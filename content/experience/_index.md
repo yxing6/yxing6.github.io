@@ -13,7 +13,7 @@ aliases = ['/resume/']
 
 ## Roles
 
-{{< cards cols="2" >}}
+{{< cards cols="1" >}}
   {{< card link="orbital-research/" title="Orbital Research" subtitle="RF Electrical Engineer Co-op<br>May – December 2025 · Burnaby, BC" >}}
   {{< card link="bosch-research/" title="Bosch Research" subtitle="Undergraduate Research Student, NV-Magnetometry in Diamond<br>May – December 2024 · Stuttgart, Germany" >}}
   {{< card link="triumf/" title="TRIUMF" subtitle="Undergraduate Research Student, Neutrino Oscillations<br>January – April 2023 · Vancouver, BC" >}}

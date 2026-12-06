@@ -16,6 +16,28 @@ I am leading the project as the team captain, gaining experience in project mana
 
 <div class="clear"></div>
 
+## My Roles
+
+### Student Design Team Co-Captain
+
+**UBC Orbit Satellite Design Team**
+
+- Co-lead a multidisciplinary team of 80 students from the University of British Columbia and Simon Fraser University in designing, testing, and operating nano-satellites, securing a launch opportunity with the European Space Agency.
+- Directed a three-week environmental test campaign (vibration, thermal balance, and thermal cycling) for an engineering model at ESA's CubeSat Support Facility in Belgium.
+- Manage a $30,000 annual budget, including preparing funding applications, procurement approval, seeking sponsorships, and expense reporting.
+- Conduct project risk analysis and improve progress visualization to enhance stakeholder communication and decision-making.
+- Direct outreach initiatives, organizing public seminars and social media campaigns to promote space exploration and showcase the team's achievements.
+
+### Radio-Frequency Communications Team Lead
+
+**UBC Orbit Satellite Design Team**
+
+- Lead the Radio Communications team to develop a half-duplex UHF link for the 1U LEO Earth Observation CubeSat, ALEASAT.
+- Manage the project licensing process, communicating with national and international regulatory bodies to secure proper spectrum licensing for launch, and a remote sensing license for image capture.
+- Perform link budget analysis and verification through ground line-of-sight testing, S-parameter measurements using a VNA, and noise figure and receiver sensitivity evaluations.
+- Design and simulate RF components, including matching networks, baluns, and filters, using LTSpice, and analyze antenna radiation patterns in Ansys HFSS.
+- Design an RF communications PCB in Altium, managing schematic capture, parts selection, RF routing, and layout. Secured sponsorship from local manufacturers for professional PCB fabrication and assembly.
+
 ## Electrical Hardware System Design
 
 <figure class="fig">
