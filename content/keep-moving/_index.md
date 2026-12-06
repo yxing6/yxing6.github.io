@@ -15,8 +15,10 @@ Outside of school and work, I love hiking, climbing and endurance running. This 
 <div class="fig-row-equal">
   <figure class="fig">
     <img src="/images/keep-moving/trail-running-35k.jpg" alt="Running down a rocky forest trail during the Buckin' Hell 35K">
+    <figcaption>[Buckin' Hell 35K Trail Race](https://trailrunning.ca/race/buckin-hell/)</figcaption>
   </figure>
   <figure class="fig">
     <img src="/images/keep-moving/victoria-marathon.jpg" alt="Lying on the grass with the Royal Victoria Marathon medal after the finish">
+    <figcaption>[Royal Victoria Marathon](https://www.runvictoriamarathon.com/)</figcaption>
   </figure>
 </div>
