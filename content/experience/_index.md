@@ -28,9 +28,3 @@ aliases = ['/resume/']
     <figcaption>Bosch Research campus, Germany</figcaption>
   </figure>
 </div>
-
-## Education
-
-**University of British Columbia** · Vancouver, BC · *September 2021 – Expected May 2027*
-
-Bachelor of Applied Science, Engineering Physics

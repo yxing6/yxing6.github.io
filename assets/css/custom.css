@@ -110,3 +110,13 @@
     height: 220px;
   }
 }
+
+/* Landscape photos in an equal-height row need a shorter height to fit */
+.fig-row-equal.landscape img {
+  height: 230px;
+}
+@media (max-width: 640px) {
+  .fig-row-equal.landscape img {
+    height: 120px;
+  }
+}
