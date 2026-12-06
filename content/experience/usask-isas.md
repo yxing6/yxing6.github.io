@@ -1,7 +1,7 @@
 +++
 date = '2026-09-13'
 draft = false
-title = 'University of Saskatchewan'
+title = 'ISAS, USask'
 weight = 4
 +++
 
@@ -13,3 +13,8 @@ weight = 4
 - Utilized SciPy linear regression to estimate global temperature anomalies from satellite data, incorporating measurement uncertainties and error propagation.
 - Interpreted results in the context of volcanic aerosol forcing and its role in short-term climate variability.
 - Documented detailed code base environment setup instructions to ensure reproducibility of climate analyses.
+
+<figure class="fig">
+  <img src="/images/experience/isas-agu-poster.jpg" alt="Research poster: Model-Dependent Stratospheric Aerosol Effective Radiative Forcing in the VolMIP volc-pinatubo-full Ensemble">
+  <figcaption>Poster with Matthew Toohey: Model-Dependent Stratospheric Aerosol Effective Radiative Forcing in the VolMIP volc-pinatubo-full Ensemble</figcaption>
+</figure>

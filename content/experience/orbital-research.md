@@ -1,7 +1,7 @@
 +++
 date = '2026-09-13'
 draft = false
-title = 'Orbital Research'
+title = 'Orbital Research Ltd.'
 weight = 1
 +++
 

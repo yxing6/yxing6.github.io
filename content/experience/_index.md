@@ -9,6 +9,15 @@ aliases = ['/resume/']
 
 **Engineering Physics, University of British Columbia**
 
+## Internships
+
+{{< cards cols="1" >}}
+  {{< card link="orbital-research/" title="Orbital Research Ltd." subtitle="RF Electrical Engineer Co-op<br>May – December 2025 · Burnaby, BC" >}}
+  {{< card link="bosch-research/" title="Bosch Research" subtitle="Undergraduate Research Student, NV-Magnetometry in Diamond<br>May – December 2024 · Stuttgart, Germany" >}}
+  {{< card link="triumf/" title="TRIUMF" subtitle="Undergraduate Research Student, Neutrino Oscillations<br>January – April 2023 · Vancouver, BC" >}}
+  {{< card link="usask-isas/" title="ISAS, USask" subtitle="Undergraduate Research Student, Climate Influence of Volcanic Eruptions<br>May – August 2022 · Saskatoon, SK" >}}
+{{< /cards >}}
+
 <div class="fig-row">
   <figure class="fig">
     <img src="/images/experience/ubc-engineering.jpg" alt="Standing on the Engineering E cairn at UBC">
@@ -19,15 +28,6 @@ aliases = ['/resume/']
     <figcaption>Bosch Research campus, Germany</figcaption>
   </figure>
 </div>
-
-## Roles
-
-{{< cards cols="1" >}}
-  {{< card link="orbital-research/" title="Orbital Research" subtitle="RF Electrical Engineer Co-op<br>May – December 2025 · Burnaby, BC" >}}
-  {{< card link="bosch-research/" title="Bosch Research" subtitle="Undergraduate Research Student, NV-Magnetometry in Diamond<br>May – December 2024 · Stuttgart, Germany" >}}
-  {{< card link="triumf/" title="TRIUMF" subtitle="Undergraduate Research Student, Neutrino Oscillations<br>January – April 2023 · Vancouver, BC" >}}
-  {{< card link="usask-isas/" title="University of Saskatchewan" subtitle="Undergraduate Research Student, Climate Influence of Volcanic Eruptions<br>May – August 2022 · Saskatoon, SK" >}}
-{{< /cards >}}
 
 ## Education
 

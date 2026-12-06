@@ -47,3 +47,43 @@
 .clear {
   clear: both;
 }
+
+/* Headings one size smaller than the theme default
+   (page title 2.25rem -> 1.875rem, sections and subsections follow) */
+.content h1 {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+.content h2 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+.content h3 {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+/* Smaller, left-aligned figure */
+.fig-small-left {
+  text-align: left;
+  width: 65%;
+}
+.fig-small-left img {
+  margin: 0;
+}
+@media (max-width: 640px) {
+  .fig-small-left {
+    width: 100%;
+  }
+}
+
+/* Links inside headings look like the heading; underline on hover */
+.content h2 a,
+.content h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+.content h2 a:hover,
+.content h3 a:hover {
+  text-decoration: underline;
+}
