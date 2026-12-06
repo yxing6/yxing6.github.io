@@ -7,18 +7,16 @@ weight = 3
 aliases = ['/photography/']
 +++
 
-Outside of school and work, I enjoy hiking, climbing and endurance running, having completed my first marathon and a 35 km trail race this year, with a 100 km ultra on the horizon for 2027. I believe that staying active fuels the focus, resilience, and positive energy I bring to a collaborative working environment.
+Outside of school and work, I love hiking, climbing and endurance running. This year I completed my first marathon and a 35 km trail race, and a 100 km ultra is on the horizon for 2027. Staying active keeps me focused and resilient, and gives me positive energy to share with my family and friends! And more hiking updates are coming!
 
-## [Buckin' Hell 35K Trail Race](https://trailrunning.ca/race/buckin-hell/)
+- [Buckin' Hell 35K Trail Race](https://trailrunning.ca/race/buckin-hell/)
+- [Royal Victoria Marathon](https://www.runvictoriamarathon.com/): hard training and finished my first full marathon in 4 hours 30 min!
 
-<figure class="fig fig-small-left">
-  <img src="/images/keep-moving/trail-running-35k.jpg" alt="Running down a rocky forest trail during the Buckin' Hell 35K">
-</figure>
-
-## [Royal Victoria Marathon](https://www.runvictoriamarathon.com/)
-
-Hard training and finished my first full marathon in 4 hours 30 min!
-
-<figure class="fig fig-small-left">
-  <img src="/images/keep-moving/victoria-marathon.jpg" alt="Lying on the grass with the Royal Victoria Marathon medal after the finish">
-</figure>
+<div class="fig-row-equal">
+  <figure class="fig">
+    <img src="/images/keep-moving/trail-running-35k.jpg" alt="Running down a rocky forest trail during the Buckin' Hell 35K">
+  </figure>
+  <figure class="fig">
+    <img src="/images/keep-moving/victoria-marathon.jpg" alt="Lying on the grass with the Royal Victoria Marathon medal after the finish">
+  </figure>
+</div>
