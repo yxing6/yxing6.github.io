@@ -10,16 +10,11 @@ type = 'docs'
   type = 'docs'
 +++
 
-I'm Yun, a final year student in [Engineering Physics](https://www.engphys.ubc.ca/) at the University of British Columbia. At UBC, I devote my time to UBC Orbit, developing a 1U Earth Observation CubeSat, [ALEASAT](https://www.ubcorbit.com/projects).
+I'm Yun, a final year student in [Engineering Physics](https://www.engphys.ubc.ca/) at the University of British Columbia. At UBC, I devote my time to [UBC Orbit](https://www.ubcorbit.com/team), developing a 1U Earth Observation CubeSat, [ALEASAT](https://www.aleasat.space/spaceship).
 
-<div class="fig-row-equal landscape">
-  <figure class="fig">
-    <img src="/projects/aleasat/aleasat-thermal-model.png" alt="ALEASAT thermal model">
-  </figure>
-  <figure class="fig">
-    <img src="/projects/aleasat/ieee-ccece-volunteer.jpg" alt="Volunteering at the IEEE CCECE 2025 conference">
-  </figure>
-</div>
+<figure class="fig">
+  <img src="/images/home/orbit-2026-11.jpg" alt="ALEASAT team photo">
+</figure>
 
 Outside of school, I enjoy doing sports! I did solo skydiving and completed my first marathon this year. Stay tuned for 100 km trail running updates!
 
