@@ -14,3 +14,14 @@ weight = 1
 - Automated test processes by developing Python scripts with SCPI commands to control power supplies, RF signal generators, and measurement instruments.
 - Led the commissioning of UHF and L-band ground stations, covering cable specification, link budget and loss calculations, antenna rotation and tracking systems, real-time beacon and image reception and demodulation, as well as overall receiver sensitivity analysis.
 - Familiar with US and EU standards on Electromagnetic Compatibility on industry and multimedia devices, and completed immunity, emission, and Electrical Fast Transient compliance testing.
+
+<div class="fig-row">
+  <figure class="fig">
+    <img src="/images/experience/emc-testing.jpg" alt="Anechoic chamber with a log-periodic antenna and test table">
+    <figcaption>EMC testing in an anechoic chamber</figcaption>
+  </figure>
+  <figure class="fig">
+    <img src="/images/experience/radiation-testing.jpg" alt="Aligning a test board in the proton beam line at TRIUMF">
+    <figcaption>Setting up radiation testing at TRIUMF</figcaption>
+  </figure>
+</div>

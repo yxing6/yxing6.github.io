@@ -10,4 +10,4 @@ type = 'docs'
   type = 'docs'
 +++
 
-Welcome! Use the list on the left to browse my resume, projects and photography.
+Welcome! Use the list on the left to browse my experience, projects, and the races that keep me moving.

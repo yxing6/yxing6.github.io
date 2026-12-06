@@ -9,6 +9,17 @@ aliases = ['/resume/']
 
 **Engineering Physics, University of British Columbia**
 
+<div class="fig-row">
+  <figure class="fig">
+    <img src="/images/experience/ubc-engineering.jpg" alt="Standing on the Engineering E cairn at UBC">
+    <figcaption>UBC Engineering, Vancouver</figcaption>
+  </figure>
+  <figure class="fig">
+    <img src="/images/experience/bosch-research-campus.jpg" alt="Bosch Research campus, Germany">
+    <figcaption>Bosch Research campus, Germany</figcaption>
+  </figure>
+</div>
+
 ## Roles
 
 {{< cards cols="1" >}}
