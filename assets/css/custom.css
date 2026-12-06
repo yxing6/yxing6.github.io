@@ -113,10 +113,10 @@
 
 /* Landscape photos in an equal-height row need a shorter height to fit */
 .fig-row-equal.landscape img {
-  height: 230px;
+  height: 180px;
 }
 @media (max-width: 640px) {
   .fig-row-equal.landscape img {
-    height: 120px;
+    height: 100px;
   }
 }
