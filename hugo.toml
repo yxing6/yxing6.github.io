@@ -4,8 +4,8 @@ title = 'Yun Xing | UBC Engineering Physics'
 theme = 'hextra'
 
 [[menu.main]]
-  name = "Resume"
-  pageRef = "/resume"
+  name = "Experience"
+  pageRef = "/experience"
   weight = 1
 
 [[menu.main]]
