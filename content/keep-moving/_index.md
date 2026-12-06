@@ -7,7 +7,7 @@ weight = 3
 aliases = ['/photography/']
 +++
 
-Outside of school and work, I love hiking, climbing and endurance running. This year I completed my first marathon and a 35 km trail race, and a 100 km ultra is on the horizon for 2027. Staying active keeps me focused and resilient, and gives me positive energy to share with my family and friends! And more hiking updates are coming!
+Outside of school and work, I love hiking, climbing and endurance running. This year I completed my first marathon and a 35 km trail race, and a 100 km ultra is on the horizon for 2027. Staying active keeps me focused and resilient, and gives me positive energy to share with my family and friends!
 
 <div class="fig-row-equal">
   <figure class="fig">
@@ -19,3 +19,5 @@ Outside of school and work, I love hiking, climbing and endurance running. This 
     <figcaption><a href="https://www.runvictoriamarathon.com/">Royal Victoria Marathon</a></figcaption>
   </figure>
 </div>
+
+You reached the end. Congrats! More hiking updates are coming ~
