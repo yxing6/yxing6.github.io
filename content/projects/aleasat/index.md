@@ -59,18 +59,34 @@ As ALEASAT targets low Earth orbit, I conducted radiation testing of the primary
   <figcaption>Harness modelling in Onshape</figcaption>
 </figure>
 
-With the hardwares and signals across subsystems consolidated, I chose connector and harness with PTFE insulation for low outgassing properties suited for space mission, then used Onshape's wiring custom features, modelled 300 electrical signals within the 1U form factor. Harnesses are non-shielded due to connector selection and space constrains, but solar panel positive and negative and PWM signals are twisted pairs. The following drawing is an example of the spacecraft's umbilical harness directing all power and data to a thermal vacuum chamber's sub-D 37 pin connector.   
+With the hardware and signals consolidated across subsystems, I selected connectors and wiring with PTFE insulation for its low outgassing properties, as required for space operation. Using Onshape's custom wiring features, I then modelled 300 electrical signals in 30 harnesses within the 1U form factor. The harnesses are unshielded because of connector selection and space constraints, so the solar panel power and return lines and the PWM signals are designed as twisted pairs to reduce loop area and electromagnetic interference. The drawing below shows the spacecraft's umbilical harness, which routes all power and data lines to the thermal vacuum chamber's 37-pin D-sub connector.
 
 <figure class="fig">
   <img src="hrn-031.png" alt="harness-031">
   <figcaption>HRN-031 Satellite umbilical cord to TVAC chamber</figcaption>
-</figure> -->
+</figure>
+
+## FlatSat Testing
+ALEASAT's Hardware-in-the-loop testing will progress through three flatsats. Flatsat-A has the on-board computer, communication, payload, and debug interface PCBs connected in a flat configuration for long-duration hardware testing, harness verification, and firmware development. Using home-made H probes, I probed near-field emission on RF traces on the COMMS PCB. 
+
+<!-- <div class="fig-row">
+  <figure class="fig">
+    <img src="flatsat-with-h-probe.jpg" alt="flat-sat">
+  </figure>
+  <figure class="fig">
+    <img src="emc-probing.jpeg" alt="spurs">
+  </figure>
+</div> -->
+<figure class="fig">
+  <img src="flatsat-A.jpeg" alt="flatsatA">
+  <figcaption>ALEASAT's first flatsat</figcaption>
+</figure>
 
 ## Spectrum Mask Compliance Testing
 
-In addition to system-level electrical hardware design, I am responsible for the RF communications subsystem.
+In addition to system-level electrical hardware design and validation, I lead the RF communications subsystem.
 
-The ALEASAT RF communications subsystem and spacecraft communication module are designed to comply with International Telecommunication Union (ITU) regulations. As part of the spectrum licensing process, I reviewed and interpreted regulatory documentation to derive the applicable spectrum mask for ALEASAT's half-duplex UHF link operating at 437.3 MHz. I developed and executed RF compliance test setups incorporating the transmitter, power amplifier, calibrated cabling, spectrum analyzer, vector network analyzer (VNA), and an automated data acquisition system using SCPI commands.
+The ALEASAT RF communications subsystem and spacecraft communication module are designed to comply with International Telecommunication Union (ITU) regulations. As part of the spectrum licensing process, I reviewed and interpreted regulatory documentation to derive the applicable spectrum mask for ALEASAT's half-duplex UHF link operating at 437.3 MHz. I developed and executed RF compliance test for the spacecraft transmitter with a 5W power amplifier IC.
 
 <div class="fig-row">
   <figure class="fig">
