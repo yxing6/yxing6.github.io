@@ -13,11 +13,11 @@ weight = 2
 
 <div class="fig-row">
   <figure class="fig">
-    <img src="/projects/aleasat/aleasat-thermal-model.png" alt="ALEASAT thermal model">
-    <figcaption>ALEASAT thermal model</figcaption>
+    <img src="/projects/aleasat/aleasat-thermal-model.png" alt="ALEASAT EM 2024">
+    <figcaption>ALEASAT Prototype Model 2024</figcaption>
   </figure>
   <figure class="fig">
-    <img src="/projects/aleasat/ieee-ccece-volunteer.jpg" alt="Volunteering at the IEEE CCECE 2025 conference">
-    <figcaption>Volunteering at the IEEE CCECE 2025 conference</figcaption>
+    <img src="/projects/aleasat/aleasat-em-2026" alt="ALEASAT EM 2026">
+    <figcaption>ALEASAT 2026 with 3D printed corner pieces</figcaption>
   </figure>
 </div>
