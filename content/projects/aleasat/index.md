@@ -73,7 +73,7 @@ ALEASAT's Hardware-in-the-loop testing will progress through three flatsats. Fla
 
 <div class="fig-row">
   <figure class="fig">
-    <img src="flatsat-with-h-probe.jpg" alt="flat-sat">
+    <img src="flatsat-with-h-probe.jpeg" alt="flat-sat">
   </figure>
   <figure class="fig">
     <img src="emc-probing.jpeg" alt="spurs">
