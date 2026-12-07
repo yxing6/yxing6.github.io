@@ -17,7 +17,7 @@ weight = 2
     <figcaption>ALEASAT Prototype Model 2024</figcaption>
   </figure>
   <figure class="fig">
-    <img src="/projects/aleasat/aleasat-em-2026" alt="ALEASAT EM 2026">
+    <img src="/projects/aleasat/aleasat-em-2026.jpeg" alt="ALEASAT EM 2026">
     <figcaption>ALEASAT 2026 with 3D printed corner pieces</figcaption>
   </figure>
 </div>
