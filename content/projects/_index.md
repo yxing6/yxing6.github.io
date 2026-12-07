@@ -14,7 +14,7 @@ weight = 2
 <div class="fig-row">
   <figure class="fig">
     <img src="/projects/aleasat/aleasat-thermal-model.png" alt="ALEASAT EM 2024">
-    <figcaption>ALEASAT Prototype Model 2024</figcaption>
+    <figcaption>ALEASAT 2024</figcaption>
   </figure>
   <figure class="fig">
     <img src="/projects/aleasat/aleasat-em-2026.jpeg" alt="ALEASAT EM 2026">
