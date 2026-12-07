@@ -68,7 +68,7 @@ The drawing below shows the spacecraft's umbilical harness, which routes all pow
   <figcaption>HRN-031 Satellite umbilical cord to TVAC chamber</figcaption>
 </figure>
 
-## FlatSat Testing
+## FlatSat Testing and EMC Probing
 ALEASAT's Hardware-in-the-loop testing will progress through three flatsats. Flatsat-A has the on-board computer, communication, payload, and debug interface PCBs connected in a flat configuration for long-duration hardware testing, harness verification, and firmware development. Using home-made H probes, I probed near-field emission on RF traces on the COMMS PCB. 
 
 <div class="fig-row">
@@ -115,10 +115,10 @@ The ALEASAT RF communications subsystem and spacecraft communication module are 
 
 ## Low Pass Filter PCB Design and Testing
 
-<figure class="fig fig-side">
+<!-- <figure class="fig fig-side">
   <img src="lpf-altium-3d.png" alt="3D view of the low pass filter PCB in Altium">
   <figcaption>3D view of the LPF PCB in Altium</figcaption>
-</figure>
+</figure> -->
 
 To design the entire RF communication link, each component must be carefully chosen, integrated, and tested.
 
