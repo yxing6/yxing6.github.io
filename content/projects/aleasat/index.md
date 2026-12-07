@@ -7,36 +7,28 @@ weight = 1
 
 <figure class="fig fig-side">
   <img src="aleasat-thermal-model.png" alt="ALEASAT thermal model">
-  <figcaption>ALEASAT Thermal Model, 2025</figcaption>
+  <figcaption>ALEASAT Engineering Model, 2024</figcaption>
 </figure>
 
-ALEASAT is an Earth Observation satellite designed to assist in disaster relief operations. Equipped with an on-board camera, it allows radio amateurs to request and receive specific imagery of Earth directly from space.
-
-I am leading the project as the team captain, gaining experience in project management, including setting quarterly priorities, engaging stakeholders, and overseeing finance and legislation. In parallel, I contributed technically to the hardware system design and the Radio Frequency Communication subsystem design.
+ALEASAT is a 1U Earth Observation CubeSat that can be used by radio amateurs to support disaster relief operations. With support from UBC, the Radio Amateurs of Canada, and the Education Office of the European Space Agency under the educational [Fly Your Satellite! Programme](https://education.esa.int/new_missions_selected_for_the_fourth_edition_of_the_fly_your_satellite_programme/), we are in the process of building and testing our satellite with an aim to launch it in a few years.
 
 <div class="clear"></div>
 
-## My Roles
+## Student Design Team Co-Captain
 
-### Student Design Team Co-Captain
-
-**UBC Orbit Satellite Design Team**
-
-- Co-lead a multidisciplinary team of 80 students from the University of British Columbia and Simon Fraser University in designing, testing, and operating nano-satellites, securing a launch opportunity with the European Space Agency.
-- Directed a three-week environmental test campaign (vibration, thermal balance, and thermal cycling) for an engineering model at ESA's CubeSat Support Facility in Belgium.
-- Manage a $30,000 annual budget, including preparing funding applications, procurement approval, seeking sponsorships, and expense reporting.
+- Co-lead 80 students from UBC and SFU in designing, testing, and operating nanosatellites; secured a launch opportunity with the European Space Agency (ESA)'s educational [Fly Your Satellite! Programme](https://education.esa.int/new_missions_selected_for_the_fourth_edition_of_the_fly_your_satellite_programme/).
+- Directed a three-week environmental test campaign (vibration, thermal balance, and thermal cycling) on an engineering model at [ESA's CubeSat Support Facility in Belgium](https://education.esa.int/three_weeks_five_tests_aleasat_one_step_closer_to_space/).
+- Manage a $30,000 annual budget, including funding applications, sponsorships, procurement, and expense reporting.
 - Conduct project risk analysis and improve progress visualization to enhance stakeholder communication and decision-making.
 - Direct outreach initiatives, organizing public seminars and social media campaigns to promote space exploration and showcase the team's achievements.
 
-### Radio-Frequency Communications Team Lead
+<!-- #### Radio-Frequency Communications Team Lead
 
-**UBC Orbit Satellite Design Team**
-
-- Lead the Radio Communications team to develop a half-duplex UHF link for the 1U LEO Earth Observation CubeSat, ALEASAT.
-- Manage the project licensing process, communicating with national and international regulatory bodies to secure proper spectrum licensing for launch, and a remote sensing license for image capture.
-- Perform link budget analysis and verification through ground line-of-sight testing, S-parameter measurements using a VNA, and noise figure and receiver sensitivity evaluations.
-- Design and simulate RF components, including matching networks, baluns, and filters, using LTSpice, and analyze antenna radiation patterns in Ansys HFSS.
-- Design an RF communications PCB in Altium, managing schematic capture, parts selection, RF routing, and layout. Secured sponsorship from local manufacturers for professional PCB fabrication and assembly.
+- Lead the radio communications team developing a half-duplex 437.3 MHz UHF link between the spacecraft and ground station.
+- Designed the spacecraft's RF communications PCB in Altium, from schematic capture and component selection through RF routing and layout. Secured sponsorship from local manufactures for IPC Class 3 fabrication and assembly; the boards passed RF functional, EMC pre-compliance, vibration, and thermal-cycling tests.
+- Developed the link budget and verified it through ground line-of-sight testing, VNA S-parameter measurements, and noise figure and receiver sensitivity measurements.
+- Evaluated the RF performance of cavity filter, circulator, PA, and RF switch; and simulated dipole and Yagi antenna radiation patterns in Ansys HFSS, including the effects of tape-antenna bending and the surrounding structure.
+- Managing spectrum licensing with national and international regulators for RF operation, and securing a remote-sensing license for on-orbit imaging. -->
 
 ## Electrical Hardware System Design
 
@@ -49,20 +41,34 @@ On ALEASAT, the on-board data handling system is implemented on a Texas Instrume
 
 The 1U CubeSat form factor, standardized at 10 cm × 10 cm × 10 cm, imposes significant constraints on available surface area while accommodating multiple power-intensive electronic subsystems. As a result, power budgeting represents one of the most critical challenges in the system design. My responsibilities included overseeing power generation characterization and testing on solar panels, allocating subsystem loads across power buses, and designing power management state machines to ensure positive net energy balance under both sunlit and eclipse orbital conditions.
 
-I also lead the electrical harness management activities, encompassing pinout documentation, cable length management, grounding and shielding design, and EMC/EMI testing at both subsystem and system levels, and conducted radiation testing on major electronics.
+I also lead the electrical harness management activities, encompassing pin-out documentation, cable length management, grounding and shielding design, and EMC/EMI testing at both subsystem and system levels.
 
-## Radiation Proton Testing
+<!-- ## Radiation Proton Testing
 
 As ALEASAT targets low Earth orbit, I conducted radiation testing of the primary microcontroller at TRIUMF, Canada's particle accelerator facility. Using the European Space Agency's SPENVIS tool, I estimated the expected mission dose rate over a five-year operational lifetime. The dual-core lockstep Texas Instruments TMS570 microcontroller demonstrated robust fault tolerance, successfully recovering from all observed single-event upsets with no permanent damage.
 
 <figure class="fig">
   <img src="triumf-proton-test.jpg" alt="Radiation test bed in the TRIUMF proton beam line">
   <figcaption>Radiation testing using the proton beam at TRIUMF</figcaption>
+</figure> -->
+
+## Harness Design and Modelling
+
+<figure class="fig fig-side">
+  <img src="aleasat-harness.png" alt="ALEASAT harness">
+  <figcaption>Harness modelling in Onshape</figcaption>
 </figure>
+
+With the hardwares and signals across subsystems consolidated, I chose connector and harness with PTFE insulation for low outgassing properties suited for space mission, then used Onshape's wiring custom features, modelled 300 electrical signals within the 1U form factor. Harnesses are non-shielded due to connector selection and space constrains, but solar panel positive and negative and PWM signals are twisted pairs. The following drawing is an example of the spacecraft's umbilical harness directing all power and data to a thermal vacuum chamber's sub-D 37 pin connector.   
+
+<figure class="fig">
+  <img src="hrn-031.png" alt="harness-031">
+  <figcaption>HRN-031 Satellite umbilical cord to TVAC chamber</figcaption>
+</figure> -->
 
 ## Spectrum Mask Compliance Testing
 
-In addition to system-level hardware design, I am responsible for the RF communications subsystem.
+In addition to system-level electrical hardware design, I am responsible for the RF communications subsystem.
 
 The ALEASAT RF communications subsystem and spacecraft communication module are designed to comply with International Telecommunication Union (ITU) regulations. As part of the spectrum licensing process, I reviewed and interpreted regulatory documentation to derive the applicable spectrum mask for ALEASAT's half-duplex UHF link operating at 437.3 MHz. I developed and executed RF compliance test setups incorporating the transmitter, power amplifier, calibrated cabling, spectrum analyzer, vector network analyzer (VNA), and an automated data acquisition system using SCPI commands.
 
