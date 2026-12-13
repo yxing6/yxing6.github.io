@@ -20,4 +20,4 @@ Outside of school and work, I love hiking, climbing and endurance running. This 
   </figure>
 </div>
 
-You reached the end. Congrats! More hiking updates are coming ~
+Word written at the end - 学如逆水行舟，不进则退；心似平原走马，易放难收。
