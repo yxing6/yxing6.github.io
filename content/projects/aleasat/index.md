@@ -139,6 +139,24 @@ The test setup includes the LPF PCB, with calibration and data acquisition using
   </figure>
 </div>
 
+## Spacecraft half-wave dipole antenna simulation in HFSS
+
+A dipole antenna was simulated in Ansys HFSS at 437 MHz in two configurations: straight (180° between the arms) and V-shaped (90° between the arms). Both use the same arm dimensions, and the patterns are compared in the plane containing the arms (XZ plane, Phi = 0°).
+
+The straight dipole shows the expected doughnut-shaped pattern, with a peak directivity of 2.13 dBi and deep nulls along the antenna axis (Theta = 0° and 180°), where directivity falls to -56.9 dBi. Bending the dipole to 90° removes these nulls. The V-dipole has only shallow minima, near Theta = -45° and 135°, and its directivity does not fall below -6.8 dBi in any direction. Its peak directivity is slightly lower, at 1.64 dBi.
+
+The V-dipole therefore gives up about 0.5 dB of peak directivity for its near-omnidirectional coverage, making it better suited for ALEASAT's nominal sun-pointing operation mode where antenna pointing towards ground station is not maintained. 
+
+<figure class="fig">
+  <img src="straight-dipole.png" alt="HFSS radiation pattern of a straight dipole at 437 MHz, showing a doughnut shape with deep nulls along the antenna axis">
+  <figcaption>Straight dipole (180°) at 437 MHz: peak directivity 2.13 dBi, with deep nulls along the antenna axis</figcaption>
+</figure>
+
+<figure class="fig">
+  <img src="90-deg-V-dipole.png" alt="HFSS radiation pattern of a 90 degree V-dipole at 437 MHz, showing near-omnidirectional coverage without deep nulls">
+  <figcaption>90° V-dipole at 437 MHz: peak directivity 1.64 dBi, with no deep nulls (minimum -6.8 dBi)</figcaption>
+</figure>
+
 ## RF Communication PCB Design and Manufacture
 
 The block diagram below shows the RF Communication PCB. It integrates a CC1110 transceiver, selected for its open-source firmware support developed by Planet Labs. The CC1110 performs baseband-to-RF and RF-to-baseband conversion. On the transmit path, an external GRF5504 power amplifier boosts the RF signal before transmission to the antenna. On the receive path, the CC1110's internal low-noise amplifier was evaluated and found sufficient to meet the system RF link budget.
